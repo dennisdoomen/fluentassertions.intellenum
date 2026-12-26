@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/Files/">
+    <File Path="README.md" />
+  </Folder>
+  <Project Path="Build/_build.csproj">
+    <Build Project="false" />
+  </Project>
+  <Project Path="FluentAssertions.Intellenum.ApiVerificationTests/FluentAssertions.Intellenum.ApiVerificationTests.csproj" />
+  <Project Path="FluentAssertions.Intellenum.Specs/FluentAssertions.Intellenum.Specs.csproj" />
+  <Project Path="FluentAssertions.Intellenum/FluentAssertions.Intellenum.csproj" />
+</Solution>
